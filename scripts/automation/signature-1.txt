@@ -1,0 +1,62 @@
+# Signature demo, part 1 (synthetic input via --automation).
+# Today -> search "north" -> open the deal -> open Maya Chen -> back -> edit,
+# save, add a note, create a linked task.
+wait 1500
+mark 01-today
+key ctrl-k
+wait 300
+type north
+wait 700
+mark 02-search
+key down down down down
+wait 200
+key enter
+wait 1200
+mark 03-deal
+key ctrl-k
+wait 300
+type maya
+wait 700
+key enter
+wait 1200
+mark 04-maya
+key alt-left
+wait 1000
+mark 05-back-to-deal
+key ctrl-shift-r
+wait 300
+key enter
+wait 500
+mark 06-stage-options
+key down
+wait 200
+key enter
+wait 300
+key tab
+key ctrl-a
+type 2027-01-29
+key tab
+key ctrl-a
+type Send revised terms Friday
+wait 500
+mark 07-edited
+key ctrl-s
+wait 1200
+mark 08-saved
+key ctrl-shift-m
+wait 300
+type Maya approved the scope. Procurement needs revised terms.
+key ctrl-enter
+wait 1200
+mark 09-note
+key ctrl-shift-t
+wait 300
+type Send revised terms
+key tab
+type tomorrow
+wait 300
+key enter
+wait 1200
+mark 10-task
+wait 1500
+quit

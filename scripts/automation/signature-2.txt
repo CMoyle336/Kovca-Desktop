@@ -1,0 +1,39 @@
+# Signature demo, part 2: run after part 1 against the same data directory.
+# Restart -> verify persisted edits, note, and task -> complete the task from
+# Today -> check the deal history -> simulate a failed save and recover.
+wait 2500
+mark 11-restarted
+key ctrl-1
+wait 300
+key down down down down down down
+wait 600
+mark 12-today-selected
+key space
+wait 1500
+mark 13-today-completed
+key ctrl-k
+wait 300
+type > fail
+wait 400
+key enter
+wait 600
+key ctrl-k
+wait 300
+type north
+wait 600
+key down down down down
+key enter
+wait 1000
+key ctrl-shift-r
+wait 300
+key tab tab
+key ctrl-a
+type Send revised terms Monday
+key ctrl-s
+wait 1200
+mark 14-save-failed
+key ctrl-s
+wait 1200
+mark 15-retried
+wait 1000
+quit

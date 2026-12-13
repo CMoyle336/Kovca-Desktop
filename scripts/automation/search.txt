@@ -1,0 +1,8 @@
+# Opens search from Today and types "north". Synthetic input via --automation.
+wait 1500
+key ctrl-k
+wait 400
+type north
+wait 800
+mark search
+wait 4000

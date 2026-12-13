@@ -1,0 +1,66 @@
+{
+  "fixture_version": 1,
+  "records": [
+    { "object": "Account", "id": "001A00000NSTROB", "modified": "-2d", "fields": {
+      "Name": "Northstar Robotik GmbH", "Industry": "Manufacturing", "BillingCity": "Munich", "Phone": "+49 89 5550 1200",
+      "Description": "German subsidiary. Separate contract and procurement team." } },
+    { "object": "Account", "id": "001B00000AURORA", "modified": "-3d", "fields": {
+      "Name": "Aurora Kliniken", "Industry": "Healthcare", "BillingCity": "Hamburg", "Phone": "+49 40 5550 3300" } },
+    { "object": "Account", "id": "001B00000FJORDE", "modified": "-1d", "fields": {
+      "Name": "Fjord Energi AS", "Industry": "Energy", "BillingCity": "Oslo", "Phone": "+47 22 55 50 10" } },
+    { "object": "Account", "id": "001B00000ATLUMI", "modified": "-6d", "fields": {
+      "Name": "Atelier Lumière", "Industry": "Design", "BillingCity": "Lyon", "Phone": "+33 4 55 50 12 12" } },
+    { "object": "Account", "id": "001B00000COSTAV", "modified": "-4d", "fields": {
+      "Name": "Costa Verde Logística", "Industry": "Logistics", "BillingCity": "Lisbon", "Phone": "+351 21 555 0140" } },
+
+    { "object": "Contact", "id": "003A00000MCHEN1", "modified": "-2d", "fields": {
+      "Name": "Lena Vogel", "Title": "Head of Operations", "AccountId": "001A00000NSTROB",
+      "Email": "lena.vogel@northstar-robotik.example", "Phone": "+49 89 5550 1242" } },
+    { "object": "Contact", "id": "003B00000HKRAUS", "modified": "-3d", "fields": {
+      "Name": "Hannah Kraus", "Title": "Chief Medical Officer", "AccountId": "001B00000AURORA",
+      "Email": "h.kraus@aurora-kliniken.example" } },
+    { "object": "Contact", "id": "003B00000OHANSN", "modified": "-1d", "fields": {
+      "Name": "Ola Hansen", "Title": "Asset Manager", "AccountId": "001B00000FJORDE",
+      "Email": "ola.hansen@fjordenergi.example" } },
+    { "object": "Contact", "id": "003B00000CDUBOI", "modified": "-6d", "fields": {
+      "Name": "Camille Dubois", "Title": "Studio Director", "AccountId": "001B00000ATLUMI",
+      "Email": "camille@atelier-lumiere.example" } },
+    { "object": "Contact", "id": "003B00000ISILVA", "modified": "-4d", "fields": {
+      "Name": "Inês Silva", "Title": "Logistics Director", "AccountId": "001B00000COSTAV",
+      "Email": "ines.silva@costaverde.example" } },
+
+    { "object": "Opportunity", "id": "006A00000NSREXP", "modified": "-2d", "fields": {
+      "Name": "Northstar Robotik — Plant Retrofit", "AccountId": "001A00000NSTROB", "StageName": "Evaluate",
+      "Amount": 390000, "CloseDate": "@+35", "Region__c": "DACH", "Renewal_Risk__c": "High",
+      "NextStep": "Technical workshop in Munich", "ContactId": "003A00000MCHEN1" } },
+    { "object": "Opportunity", "id": "006B00000AURIMG", "modified": "-3d", "fields": {
+      "Name": "Aurora Kliniken — Imaging Archive", "AccountId": "001B00000AURORA", "StageName": "Contract",
+      "Amount": 610000, "CloseDate": "@+12", "Region__c": "DACH", "Renewal_Risk__c": "Low",
+      "NextStep": "Legal review of DPA", "ContactId": "003B00000HKRAUS" } },
+    { "object": "Opportunity", "id": "006B00000FJDWND", "modified": "-1d", "fields": {
+      "Name": "Fjord Energi — Wind Farm Telemetry", "AccountId": "001B00000FJORDE", "StageName": "Qualify",
+      "Amount": 255000, "CloseDate": "@+70", "Region__c": "Nordics", "Renewal_Risk__c": "Medium",
+      "NextStep": "Qualify budget owner", "ContactId": "003B00000OHANSN" } },
+    { "object": "Opportunity", "id": "006B00000ATLSTD", "modified": "-6d", "fields": {
+      "Name": "Atelier Lumière — Studio Licenses", "AccountId": "001B00000ATLUMI", "StageName": "Won",
+      "Amount": 48000, "CloseDate": "@-6", "Region__c": "France", "ContactId": "003B00000CDUBOI" } },
+    { "object": "Opportunity", "id": "006B00000CVROUT", "modified": "-4d", "fields": {
+      "Name": "Costa Verde — Route Optimization", "AccountId": "001B00000COSTAV", "StageName": "Evaluate",
+      "Amount": 175000, "CloseDate": "@+28", "Region__c": "Iberia", "Renewal_Risk__c": "High",
+      "NextStep": "Pilot results review", "ContactId": "003B00000ISILVA" } },
+
+    { "object": "Task", "id": "00TA00000T00001", "modified": "-2d", "fields": {
+      "Subject": "Book Munich workshop room", "ActivityDate": "@-1", "Status": "Open",
+      "WhatId": "006A00000NSREXP", "WhoId": "003A00000MCHEN1" } },
+    { "object": "Task", "id": "00TB00000T00002", "modified": "-3d", "fields": {
+      "Subject": "Send DPA redlines to Aurora legal", "ActivityDate": "@+0", "Status": "Open",
+      "WhatId": "006B00000AURIMG", "WhoId": "003B00000HKRAUS" } },
+    { "object": "Task", "id": "00TB00000T00003", "modified": "-1d", "fields": {
+      "Subject": "Telemetry sample data for Ola", "ActivityDate": "@+3", "Status": "Open",
+      "WhatId": "006B00000FJDWND", "WhoId": "003B00000OHANSN" } }
+  ],
+  "notes": [
+    { "id": "002B00000NOTE01", "parent": { "object": "Opportunity", "id": "006A00000NSREXP" }, "created": "-5d",
+      "body": "Lena wants the retrofit scheduled around the August shutdown." }
+  ]
+}

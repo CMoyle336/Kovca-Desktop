@@ -1,0 +1,48 @@
+[workspace]
+resolver = "3"
+members = ["apps/desktop", "crates/crm-core", "crates/demo-store"]
+default-members = ["apps/desktop", "crates/crm-core", "crates/demo-store"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Proprietary"
+publish = false
+
+[workspace.dependencies]
+crm-core = { path = "crates/crm-core" }
+demo-store = { path = "crates/demo-store" }
+
+anyhow = "1.0"
+chrono = { version = "0.4.46", default-features = false, features = ["std", "clock", "serde"] }
+directories = "6.0"
+gpui-kit = "0.13.0"
+log = "0.4"
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive", "rc"] }
+serde_json = "1.0"
+tempfile = "3.27"
+thiserror = "2.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+# GPUI and its text/layout stack are slow when unoptimized; keep app code debuggable.
+[profile.dev.package]
+gpui-pre = { opt-level = 3 }
+gpui-component = { opt-level = 3 }
+gpui-kit = { opt-level = 3 }
+gpui-kit-assets = { opt-level = 3 }
+gpui-pre-platform = { opt-level = 3 }
+taffy = { opt-level = 3 }
+ttf-parser = { opt-level = 3 }
+libsqlite3-sys = { opt-level = 3 }
+
+[profile.release]
+codegen-units = 16
+lto = "thin"

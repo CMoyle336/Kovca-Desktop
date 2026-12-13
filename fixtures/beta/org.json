@@ -1,0 +1,129 @@
+{
+  "fixture_version": 1,
+  "profile": {
+    "org_id": "beta",
+    "user_id": "005B0000000DEMO",
+    "org_name": "Beta Demo Org (EU)",
+    "user_name": "Jordan Rivera",
+    "default_currency": "EUR"
+  },
+  "objects": [
+    {
+      "api_name": "Account",
+      "label": "Customer",
+      "label_plural": "Customers",
+      "name_field": "Name",
+      "highlights": ["Industry", "BillingCity", "Phone"],
+      "list_columns": ["BillingCity", "Industry"],
+      "search_fields": ["BillingCity"],
+      "fields": [
+        { "api_name": "Name", "label": "Customer name", "type": "text", "max_length": 255, "editable": true, "required": true },
+        { "api_name": "Industry", "label": "Sector", "type": "picklist", "editable": true,
+          "picklist": [
+            { "value": "Manufacturing", "label": "Manufacturing" },
+            { "value": "Healthcare", "label": "Healthcare" },
+            { "value": "Energy", "label": "Energy" },
+            { "value": "Logistics", "label": "Logistics" },
+            { "value": "Design", "label": "Design" }
+          ] },
+        { "api_name": "Phone", "label": "Phone", "type": "phone", "max_length": 40, "editable": true },
+        { "api_name": "BillingCity", "label": "City", "type": "text", "max_length": 40, "editable": true },
+        { "api_name": "Description", "label": "Description", "type": "textarea", "max_length": 32000, "editable": true }
+      ],
+      "layout": [
+        { "label": "Customer", "fields": ["Name", "Industry", "BillingCity", "Phone"] },
+        { "label": "Description", "fields": ["Description"] }
+      ],
+      "related_lists": [
+        { "label": "Deals", "object": "Opportunity", "field": "AccountId", "columns": ["StageName", "Amount", "CloseDate"] },
+        { "label": "People", "object": "Contact", "field": "AccountId", "columns": ["Title", "Email"] }
+      ]
+    },
+    {
+      "api_name": "Contact",
+      "label": "Person",
+      "label_plural": "People",
+      "name_field": "Name",
+      "highlights": ["Title", "AccountId", "Email"],
+      "list_columns": ["AccountId", "Title"],
+      "search_fields": ["Email", "Title"],
+      "fields": [
+        { "api_name": "Name", "label": "Name", "type": "text", "max_length": 121, "editable": true, "required": true },
+        { "api_name": "Title", "label": "Role", "type": "text", "max_length": 128, "editable": true },
+        { "api_name": "AccountId", "label": "Customer", "type": "reference", "reference_to": ["Account"], "editable": false },
+        { "api_name": "Email", "label": "Email", "type": "email", "max_length": 80, "editable": true },
+        { "api_name": "Phone", "label": "Phone", "type": "phone", "max_length": 40, "editable": true }
+      ],
+      "layout": [
+        { "label": "Person", "fields": ["Name", "Title", "AccountId", "Email", "Phone"] }
+      ],
+      "related_lists": [
+        { "label": "Deals", "object": "Opportunity", "field": "ContactId", "columns": ["StageName", "Amount", "CloseDate"] }
+      ]
+    },
+    {
+      "api_name": "Opportunity",
+      "label": "Deal",
+      "label_plural": "Deals",
+      "name_field": "Name",
+      "highlights": ["AccountId", "StageName", "Amount", "CloseDate", "Region__c"],
+      "list_columns": ["StageName", "Amount", "Region__c"],
+      "search_fields": ["Region__c", "Renewal_Risk__c"],
+      "fields": [
+        { "api_name": "Name", "label": "Deal name", "type": "text", "max_length": 120, "editable": true, "required": true },
+        { "api_name": "AccountId", "label": "Customer", "type": "reference", "reference_to": ["Account"], "editable": false },
+        { "api_name": "StageName", "label": "Sales stage", "type": "picklist", "editable": true, "required": true,
+          "picklist": [
+            { "value": "Qualify", "label": "Qualify", "default": true },
+            { "value": "Evaluate", "label": "Evaluate" },
+            { "value": "Contract", "label": "Contract" },
+            { "value": "Won", "label": "Won", "closed": true, "won": true },
+            { "value": "Lost", "label": "Lost", "closed": true }
+          ] },
+        { "api_name": "Amount", "label": "Deal value", "type": "currency", "editable": false,
+          "help": "Deal value is maintained by finance." },
+        { "api_name": "CloseDate", "label": "Expected close", "type": "date", "editable": true, "required": true },
+        { "api_name": "Region__c", "label": "Sales region", "type": "text", "max_length": 40, "editable": true },
+        { "api_name": "Renewal_Risk__c", "label": "Renewal risk", "type": "picklist", "readable": false, "editable": false,
+          "picklist": [
+            { "value": "Low", "label": "Low" },
+            { "value": "Medium", "label": "Medium" },
+            { "value": "High", "label": "High" }
+          ] },
+        { "api_name": "NextStep", "label": "Next step", "type": "text", "max_length": 255, "editable": true },
+        { "api_name": "ContactId", "label": "Main contact", "type": "reference", "reference_to": ["Contact"], "editable": false },
+        { "api_name": "Description", "label": "Deal summary", "type": "textarea", "max_length": 32000, "editable": true }
+      ],
+      "layout": [
+        { "label": "Overview", "fields": ["StageName", "CloseDate", "Region__c", "Renewal_Risk__c", "Amount"] },
+        { "label": "Plan", "fields": ["NextStep", "Name", "AccountId", "ContactId", "Description"] }
+      ],
+      "related_lists": []
+    },
+    {
+      "api_name": "Task",
+      "label": "Task",
+      "label_plural": "Tasks",
+      "name_field": "Subject",
+      "searchable": false,
+      "highlights": ["Status", "ActivityDate", "WhatId"],
+      "list_columns": ["ActivityDate", "WhatId"],
+      "fields": [
+        { "api_name": "Subject", "label": "Subject", "type": "text", "max_length": 255, "editable": true, "required": true },
+        { "api_name": "ActivityDate", "label": "Due", "type": "date", "editable": true },
+        { "api_name": "Status", "label": "Status", "type": "picklist", "editable": true, "required": true,
+          "picklist": [
+            { "value": "Open", "label": "Open", "default": true },
+            { "value": "Done", "label": "Done", "closed": true }
+          ] },
+        { "api_name": "WhatId", "label": "Related to", "type": "reference", "reference_to": ["Opportunity", "Account"], "editable": false },
+        { "api_name": "WhoId", "label": "Person", "type": "reference", "reference_to": ["Contact"], "editable": false },
+        { "api_name": "Description", "label": "Comments", "type": "textarea", "max_length": 32000, "editable": true }
+      ],
+      "layout": [
+        { "label": "Task", "fields": ["Subject", "Status", "ActivityDate", "WhatId", "WhoId", "Description"] }
+      ],
+      "related_lists": []
+    }
+  ]
+}

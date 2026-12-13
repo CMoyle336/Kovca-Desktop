@@ -1,0 +1,35 @@
+[package]
+name = "crm-desktop"
+description = "CRM Desktop: a native, keyboard-first workspace for people who work in Salesforce every day."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+default-run = "crm-desktop"
+
+[lib]
+name = "crm_desktop"
+path = "src/lib.rs"
+
+[[bin]]
+name = "crm-desktop"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+crm-core.workspace = true
+demo-store.workspace = true
+directories.workspace = true
+gpui-kit.workspace = true
+log.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+gpui-kit = { workspace = true, features = ["test-support"] }
+tempfile.workspace = true
+
+[lints]
+workspace = true

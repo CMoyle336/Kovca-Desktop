@@ -1,0 +1,157 @@
+{
+  "fixture_version": 1,
+  "records": [
+    { "object": "Account", "id": "001A00000NSTROB", "modified": "-1d", "fields": {
+      "Name": "Northstar Robotics", "Type": "Customer", "Industry": "Manufacturing", "BillingCity": "Pittsburgh",
+      "Phone": "+1 412 555 0100", "Website": "northstar-robotics.example", "AnnualRevenue": 84000000,
+      "Description": "Builds autonomous material-handling robots for mid-size plants. Two plants live (Pittsburgh, Erie); a third is planned for 2027." } },
+    { "object": "Account", "id": "001A00000NSTLOG", "modified": "-2d", "fields": {
+      "Name": "Northstar Logistics", "Type": "Prospect", "Industry": "Logistics", "BillingCity": "Columbus",
+      "Phone": "+1 614 555 0175", "Website": "northstarlogistics.example", "AnnualRevenue": 31000000 } },
+    { "object": "Account", "id": "001A00000NGATEF", "modified": "-4d", "fields": {
+      "Name": "Northgate Foods", "Type": "Prospect", "Industry": "Retail", "BillingCity": "Minneapolis",
+      "Phone": "+1 612 555 0133", "AnnualRevenue": 260000000 } },
+    { "object": "Account", "id": "001A00000BLUWTR", "modified": "-3d", "fields": {
+      "Name": "Bluewater Health Partners", "Type": "Customer", "Industry": "Healthcare", "BillingCity": "Boston",
+      "Phone": "+1 617 555 0190", "AnnualRevenue": 410000000 } },
+    { "object": "Account", "id": "001A00000CEDRPN", "modified": "-10d", "fields": {
+      "Name": "Cedar & Pine Outfitters", "Type": "Customer", "Industry": "Retail", "BillingCity": "Portland",
+      "Phone": "+1 503 555 0111", "AnnualRevenue": 58000000 } },
+    { "object": "Account", "id": "001A00000HELIXB", "modified": "-8d", "fields": {
+      "Name": "Helix Biomaterials", "Type": "Prospect", "Industry": "Healthcare", "BillingCity": "San Diego",
+      "Phone": "+1 619 555 0158", "AnnualRevenue": 120000000 } },
+    { "object": "Account", "id": "001A00000LUMENG", "modified": "-1d", "fields": {
+      "Name": "Lumen Grid Energy", "Type": "Customer", "Industry": "Energy", "BillingCity": "Austin",
+      "Phone": "+1 512 555 0107", "AnnualRevenue": 930000000 } },
+    { "object": "Account", "id": "001A00000QUARRY", "modified": "-20d", "fields": {
+      "Name": "Quarry Stone Builders", "Type": "Prospect", "Industry": "Construction", "BillingCity": "Denver",
+      "Phone": "+1 303 555 0164" } },
+    { "object": "Account", "id": "001A00000SUMMIT", "modified": "-5d", "fields": {
+      "Name": "Summit Credit Union", "Type": "Customer", "Industry": "Financial Services", "BillingCity": "Salt Lake City",
+      "Phone": "+1 801 555 0122", "AnnualRevenue": 75000000 } },
+    { "object": "Account", "id": "001A00000VANTGE", "modified": "-12d", "fields": {
+      "Name": "Vantage Media Group", "Type": "Partner", "Industry": "Media", "BillingCity": "Chicago",
+      "Phone": "+1 312 555 0199" } },
+
+    { "object": "Contact", "id": "003A00000MCHEN1", "modified": "-1d", "fields": {
+      "Name": "Maya Chen", "Title": "VP Operations", "AccountId": "001A00000NSTROB",
+      "Email": "maya.chen@northstar-robotics.example", "Phone": "+1 412 555 0142",
+      "Description": "Economic buyer for the expansion. Prefers short written summaries after calls; decides with Daniel (procurement)." } },
+    { "object": "Contact", "id": "003A00000DOKAFR", "modified": "-6d", "fields": {
+      "Name": "Daniel Okafor", "Title": "Procurement Manager", "AccountId": "001A00000NSTROB",
+      "Email": "daniel.okafor@northstar-robotics.example", "Phone": "+1 412 555 0148" } },
+    { "object": "Contact", "id": "003A00000SRAMOS", "modified": "-9d", "fields": {
+      "Name": "Sofia Ramos", "Title": "Director of Engineering", "AccountId": "001A00000NSTROB",
+      "Email": "sofia.ramos@northstar-robotics.example" } },
+    { "object": "Contact", "id": "003A00000PNATRJ", "modified": "-2d", "fields": {
+      "Name": "Priya Natarajan", "Title": "Chief Operating Officer", "AccountId": "001A00000NSTLOG",
+      "Email": "priya@northstarlogistics.example", "Phone": "+1 614 555 0181" } },
+    { "object": "Contact", "id": "003A00000TBRNDT", "modified": "-7d", "fields": {
+      "Name": "Tomas Brandt", "Title": "Fleet Manager", "AccountId": "001A00000NSTLOG",
+      "Email": "tomas@northstarlogistics.example" } },
+    { "object": "Contact", "id": "003A00000ELINDQ", "modified": "-4d", "fields": {
+      "Name": "Erik Lindqvist", "Title": "Category Manager", "AccountId": "001A00000NGATEF",
+      "Email": "erik.lindqvist@northgatefoods.example" } },
+    { "object": "Contact", "id": "003A00000AWASHI", "modified": "-3d", "fields": {
+      "Name": "Aisha Washington", "Title": "Chief Information Officer", "AccountId": "001A00000BLUWTR",
+      "Email": "awashington@bluewaterhealth.example", "Phone": "+1 617 555 0193" } },
+    { "object": "Contact", "id": "003A00000GPATEL", "modified": "-10d", "fields": {
+      "Name": "Gabriel Patel", "Title": "Head of Supply Chain", "AccountId": "001A00000CEDRPN",
+      "Email": "gabriel.patel@cedarpine.example" } },
+    { "object": "Contact", "id": "003A00000NOVAKH", "modified": "-8d", "fields": {
+      "Name": "Nora Novak", "Title": "VP Research", "AccountId": "001A00000HELIXB",
+      "Email": "nnovak@helixbio.example" } },
+    { "object": "Contact", "id": "003A00000RIDALG", "modified": "-1d", "fields": {
+      "Name": "Rafael Hidalgo", "Title": "Grid Operations Lead", "AccountId": "001A00000LUMENG",
+      "Email": "rafael.hidalgo@lumengrid.example", "Phone": "+1 512 555 0110" } },
+    { "object": "Contact", "id": "003A00000KMURPH", "modified": "-20d", "fields": {
+      "Name": "Kate Murphy", "Title": "Project Executive", "AccountId": "001A00000QUARRY",
+      "Email": "kmurphy@quarrystone.example" } },
+    { "object": "Contact", "id": "003A00000JWEBER", "modified": "-5d", "fields": {
+      "Name": "Jonas Weber", "Title": "Chief Financial Officer", "AccountId": "001A00000SUMMIT",
+      "Email": "jweber@summitcu.example" } },
+    { "object": "Contact", "id": "003A00000LMOREA", "modified": "-12d", "fields": {
+      "Name": "Lauren Moreau", "Title": "Head of Partnerships", "AccountId": "001A00000VANTGE",
+      "Email": "lauren.moreau@vantagemedia.example" } },
+
+    { "object": "Opportunity", "id": "006A00000NSREXP", "modified": "-1d", "fields": {
+      "Name": "Northstar Robotics — Expansion", "AccountId": "001A00000NSTROB", "StageName": "Discovery",
+      "Amount": 480000, "CloseDate": "@+21", "NextStep": "Confirm scope with Maya",
+      "Renewal_Risk__c": "Medium", "ContactId": "003A00000MCHEN1", "Site_Location__c": "40.4406° N, 79.9959° W",
+      "Description": "Second-phase rollout of autonomous pallet movers across the Pittsburgh and Erie plants." } },
+    { "object": "Opportunity", "id": "006A00000NSRREN", "modified": "-6d", "fields": {
+      "Name": "Northstar Robotics — Support Renewal", "AccountId": "001A00000NSTROB", "StageName": "Proposal",
+      "Amount": 96000, "CloseDate": "@+45", "NextStep": "Send renewal quote", "Renewal_Risk__c": "Low",
+      "ContactId": "003A00000DOKAFR" } },
+    { "object": "Opportunity", "id": "006A00000NSLPLT", "modified": "-2d", "fields": {
+      "Name": "Northstar Logistics — Fleet Pilot", "AccountId": "001A00000NSTLOG", "StageName": "Discovery",
+      "Amount": 150000, "CloseDate": "@+60", "NextStep": "Book discovery workshop", "Renewal_Risk__c": "High",
+      "ContactId": "003A00000PNATRJ" } },
+    { "object": "Opportunity", "id": "006A00000NGFPOS", "modified": "-4d", "fields": {
+      "Name": "Northgate Foods — Store Rollout", "AccountId": "001A00000NGATEF", "StageName": "Proposal",
+      "Amount": 220000, "CloseDate": "@+30", "NextStep": "Pricing review with category team",
+      "ContactId": "003A00000ELINDQ" } },
+    { "object": "Opportunity", "id": "006A00000BLUEHR", "modified": "-3d", "fields": {
+      "Name": "Bluewater Health — Records Integration", "AccountId": "001A00000BLUWTR", "StageName": "Proposal",
+      "Amount": 310000, "CloseDate": "@+14", "NextStep": "Present to IT steering committee",
+      "Renewal_Risk__c": "Medium", "ContactId": "003A00000AWASHI" } },
+    { "object": "Opportunity", "id": "006A00000CDRWMS", "modified": "-10d", "fields": {
+      "Name": "Cedar & Pine — Warehouse Upgrade", "AccountId": "001A00000CEDRPN", "StageName": "Closed Won",
+      "Amount": 125000, "CloseDate": "@-10", "ContactId": "003A00000GPATEL" } },
+    { "object": "Opportunity", "id": "006A00000HELXLB", "modified": "-8d", "fields": {
+      "Name": "Helix Biomaterials — Lab Automation", "AccountId": "001A00000HELIXB", "StageName": "Discovery",
+      "Amount": 540000, "CloseDate": "@+75", "NextStep": "Share pricing deck", "Renewal_Risk__c": "High",
+      "ContactId": "003A00000NOVAKH" } },
+    { "object": "Opportunity", "id": "006A00000LUMNGD", "modified": "-1d", "fields": {
+      "Name": "Lumen Grid — Substation Monitoring", "AccountId": "001A00000LUMENG", "StageName": "Proposal",
+      "Amount": 275000, "CloseDate": "@+9", "NextStep": "Site visit follow-up", "Renewal_Risk__c": "Low",
+      "ContactId": "003A00000RIDALG" } },
+    { "object": "Opportunity", "id": "006A00000QRYSAF", "modified": "-20d", "fields": {
+      "Name": "Quarry Stone — Site Safety Kits", "AccountId": "001A00000QUARRY", "StageName": "Closed Lost",
+      "Amount": 42000, "CloseDate": "@-20", "ContactId": "003A00000KMURPH" } },
+    { "object": "Opportunity", "id": "006A00000SUMCRM", "modified": "-5d", "fields": {
+      "Name": "Summit Credit Union — Member Insights", "AccountId": "001A00000SUMMIT", "StageName": "Discovery",
+      "Amount": 88000, "CloseDate": "@+40", "NextStep": "Intro call with CFO", "ContactId": "003A00000JWEBER" } },
+    { "object": "Opportunity", "id": "006A00000VNTPRT", "modified": "-12d", "fields": {
+      "Name": "Vantage Media — Co-marketing", "AccountId": "001A00000VANTGE", "StageName": "Discovery",
+      "Amount": 30000, "CloseDate": "@+50", "ContactId": "003A00000LMOREA" } },
+
+    { "object": "Task", "id": "00TA00000T00001", "modified": "-3d", "fields": {
+      "Subject": "Confirm security review date", "ActivityDate": "@-2", "Status": "Not Started", "Priority": "High",
+      "WhatId": "006A00000NSREXP", "WhoId": "003A00000MCHEN1" } },
+    { "object": "Task", "id": "00TA00000T00002", "modified": "-2d", "fields": {
+      "Subject": "Send pricing deck to Helix", "ActivityDate": "@+0", "Status": "Not Started", "Priority": "Normal",
+      "WhatId": "006A00000HELXLB", "WhoId": "003A00000NOVAKH" } },
+    { "object": "Task", "id": "00TA00000T00003", "modified": "-3d", "fields": {
+      "Subject": "Prep QBR agenda for Bluewater", "ActivityDate": "@+2", "Status": "In Progress", "Priority": "Normal",
+      "WhatId": "006A00000BLUEHR", "WhoId": "003A00000AWASHI" } },
+    { "object": "Task", "id": "00TA00000T00004", "modified": "-2d", "fields": {
+      "Subject": "Call Priya about pilot timeline", "ActivityDate": "@+0", "Status": "Not Started", "Priority": "High",
+      "WhatId": "006A00000NSLPLT", "WhoId": "003A00000PNATRJ" } },
+    { "object": "Task", "id": "00TA00000T00005", "modified": "-6d", "fields": {
+      "Subject": "Renewal quote review with finance", "ActivityDate": "@+1", "Status": "Not Started", "Priority": "Normal",
+      "WhatId": "006A00000NSRREN", "WhoId": "003A00000DOKAFR" } },
+    { "object": "Task", "id": "00TA00000T00006", "modified": "-1d", "fields": {
+      "Subject": "Follow up on substation site visit", "ActivityDate": "@-1", "Status": "Not Started", "Priority": "Normal",
+      "WhatId": "006A00000LUMNGD", "WhoId": "003A00000RIDALG" } },
+    { "object": "Task", "id": "00TA00000T00007", "modified": "-4d", "fields": {
+      "Subject": "Draft proposal for Northgate", "ActivityDate": "@+5", "Status": "Not Started", "Priority": "Normal",
+      "WhatId": "006A00000NGFPOS", "WhoId": "003A00000ELINDQ" } },
+    { "object": "Task", "id": "00TA00000T00008", "modified": "-9d", "fields": {
+      "Subject": "Send kickoff notes to Cedar & Pine", "ActivityDate": "@-9", "Status": "Completed", "Priority": "Low",
+      "WhatId": "006A00000CDRWMS", "WhoId": "003A00000GPATEL" } },
+    { "object": "Task", "id": "00TA00000T00009", "modified": "-5d", "fields": {
+      "Subject": "Intro call with Summit CFO", "ActivityDate": "@+7", "Status": "Not Started", "Priority": "Normal",
+      "WhatId": "006A00000SUMCRM", "WhoId": "003A00000JWEBER" } }
+  ],
+  "notes": [
+    { "id": "002A00000NOTE01", "parent": { "object": "Opportunity", "id": "006A00000NSREXP" }, "created": "-6d",
+      "body": "Discovery call with Maya and Sofia.\nMain pain: manual pallet moves between lines 3 and 4.\nThey want a phased rollout, Erie plant first." },
+    { "id": "002A00000NOTE02", "parent": { "object": "Opportunity", "id": "006A00000NSREXP" }, "created": "-3d",
+      "body": "Daniel says procurement needs a security questionnaire before any proposal goes out." },
+    { "id": "002A00000NOTE03", "parent": { "object": "Opportunity", "id": "006A00000BLUEHR" }, "created": "-4d",
+      "body": "IT steering committee meets the second Tuesday of the month. Aisha will champion the integration." },
+    { "id": "002A00000NOTE04", "parent": { "object": "Account", "id": "001A00000NSTROB" }, "created": "-14d",
+      "body": "Quarterly review: uptime 99.4%, two support escalations closed. Expansion budget approved in principle." }
+  ]
+}
